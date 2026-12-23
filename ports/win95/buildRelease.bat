@@ -1,0 +1,1 @@
+E:\library\msvc6\MSVC600-master\Common\MSDev98\Bin\MSDEV.EXE clover_engine_win95.dsw /MAKE "clover_engine - Win32 Release"

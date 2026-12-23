@@ -1,0 +1,9 @@
+CMakeCache.txt
+
+ports/win95/CMakeFiles
+ports/win95/Release
+*.dsp.cmake
+*.dsp
+*.dsw
+*.plg
+*install.cmake
