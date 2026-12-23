@@ -1,6 +1,9 @@
 typedef unsigned char u8;
 typedef signed char i8;
 typedef struct { i8 x, y; } vec2i8;
+typedef u8 boolean;
+#define BOOLEAN_TRUE 1
+#define BOOLEAN_FALSE 0
 
 static vec2i8 directionLut[128];
 static u8 angleLut[511][511];
